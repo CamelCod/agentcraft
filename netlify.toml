@@ -3,6 +3,10 @@
   command = "npm run build"
   publish = "dist"
 
+[build.environment]
+  PUBLIC_POSTHOG_PROJECT_TOKEN = "phc_BFxlEbKZFINXaKNYVAESvwytg4QEA5fQn0ukbZ9G5Ik"
+  PUBLIC_POSTHOG_HOST = "https://us.i.posthog.com"
+
 [[redirects]]
   from   = "/"
   to     = "/agentcraft/"
