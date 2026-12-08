@@ -5,18 +5,31 @@ export default {
     extend: {
       colors: {
         primary: {
-          50: '#f0f9ff',
-          100: '#e0f2fe',
-          200: '#bae6fd',
-          300: '#7dd3fc',
-          400: '#38bdf8',
-          500: '#0ea5e9',
-          600: '#0284c7',
-          700: '#0369a1',
-          800: '#075985',
-          900: '#0c4a6e',
-          950: '#082f49',
+          50: '#F5F7FA',
+          100: '#E8EDF5',
+          200: '#D1DAE9',
+          300: '#A9BBD4',
+          400: '#7E95B5',
+          500: '#54719A',
+          600: '#0A192F',
+          700: '#081424',
+          800: '#060E1B',
+          900: '#03070F',
+          950: '#020509',
         },
+        accent: {
+          DEFAULT: '#D97706',
+          dark: '#A85A04',
+        },
+        ink: '#0A192F',
+        mut: '#4B5568',
+        line: '#DFE3EA',
+        sunk: '#F3F5F8',
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['Outfit', 'Inter', 'sans-serif'],
+        mono: ['IBM Plex Mono', 'ui-monospace', 'monospace'],
       },
       typography: {
         DEFAULT: {

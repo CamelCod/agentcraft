@@ -10,31 +10,44 @@ const navigation = [
 ];
 ---
 
-<header class="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
-  <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex justify-between items-center h-16">
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-line">
+  <nav class="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center min-h-[68px] gap-6">
       <!-- Logo -->
-      <a href={base} class="flex items-center gap-2 font-bold text-xl">
-        <span class="text-2xl">🤖</span>
-        <span class="gradient-text">AgentCraft</span>
+      <a href={base} class="flex items-center gap-2.5 mr-auto">
+        <svg width="30" height="26" viewBox="0 0 410 354" fill="none" aria-hidden="true" class="text-ink">
+          <path d="M410 16H165A146 161 0 0 0 165 338H340" stroke="currentColor" stroke-width="32"/>
+          <rect x="378" y="0" width="32" height="72" fill="currentColor"/>
+          <path fill="currentColor" fill-rule="evenodd" d="M112 291L197 70H247L330 291H290L271 235H170L152 291ZM184 204H258L222 105Z"/>
+          <rect x="363" y="306" width="47" height="48" fill="#D97706"/>
+        </svg>
+        <span>
+          <span class="block font-display font-bold text-[21px] leading-none tracking-tight text-ink">AgentCraft</span>
+          <span class="hidden sm:block font-mono text-[11px] text-mut mt-1">AI AGENTS &amp; AUTOMATION</span>
+        </span>
       </a>
-      
+
       <!-- Desktop Navigation -->
-      <div class="hidden md:flex items-center gap-8">
+      <div class="hidden md:flex items-center gap-5">
         {navigation.map(item => (
-          <a 
+          <a
             href={item.href}
-            class="text-gray-700 hover:text-primary-600 font-medium transition-colors"
+            class="text-[15px] font-medium text-mut hover:text-ink transition-colors"
           >
             {item.name}
           </a>
         ))}
       </div>
-      
+
+      <!-- CTA -->
+      <a href={`${base}push`} class="btn btn-primary hidden sm:inline-flex !min-h-[40px] !px-4 !py-2 text-sm">
+        Subscribe
+      </a>
+
       <!-- Mobile Menu Button -->
-      <button 
+      <button
         id="mobile-menu-button"
-        class="md:hidden p-2 rounded-lg hover:bg-gray-100"
+        class="md:hidden p-2 rounded-md hover:bg-sunk"
         aria-label="Toggle menu"
       >
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -42,13 +55,13 @@ const navigation = [
         </svg>
       </button>
     </div>
-    
+
     <!-- Mobile Menu -->
     <div id="mobile-menu" class="hidden md:hidden pb-4">
       {navigation.map(item => (
-        <a 
+        <a
           href={item.href}
-          class="block py-2 text-gray-700 hover:text-primary-600 font-medium transition-colors"
+          class="block py-2 text-mut hover:text-ink font-medium transition-colors"
         >
           {item.name}
         </a>
@@ -61,7 +74,7 @@ const navigation = [
   // Mobile menu toggle
   const button = document.getElementById('mobile-menu-button');
   const menu = document.getElementById('mobile-menu');
-  
+
   button?.addEventListener('click', () => {
     menu?.classList.toggle('hidden');
   });

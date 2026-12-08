@@ -18,79 +18,131 @@ const featuredAnalysis = analysisPosts[0];
 const base = import.meta.env.BASE_URL;
 ---
 
-<BaseLayout 
+<BaseLayout
   title="AgentCraft - Intelligent Agents & Automation Tools"
   description="A collection of intelligent agents and automation tools designed to streamline workflows and enhance productivity."
 >
   <Header />
-  
+
   <main>
     <!-- Hero Section -->
-    <section class="bg-gradient-to-br from-primary-50 via-purple-50 to-pink-50 py-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center">
-          <h1 class="text-5xl md:text-6xl font-bold mb-6">
-            Build Intelligent <span class="gradient-text">Agents</span>
-            <br />That Actually Work
-          </h1>
-          <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-            AgentCraft provides the tools, insights, and resources you need to create 
-            powerful AI agents and automate your workflows effectively.
-          </p>
-          <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href={`${base}blog`} class="btn btn-primary">
-              Explore Blog
-            </a>
-            <a href="https://github.com/CamelCod/agentcraft" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
-              View on GitHub
-            </a>
-          </div>
-        </div>
-        
-        <!-- Feature Cards -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
-          <div class="bg-white rounded-lg p-6 shadow-md">
-            <div class="text-4xl mb-4">📚</div>
-            <h3 class="text-xl font-bold mb-2">In-Depth Tutorials</h3>
-            <p class="text-gray-600">
-              Step-by-step guides to building and deploying AI agents for various use cases.
+    <section class="py-16 md:py-24">
+      <div class="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-8 lg:gap-14 items-center">
+          <div>
+            <h1 class="text-[clamp(36px,5.2vw,58px)]">
+              Intelligent agents and automation tooling, documented properly
+            </h1>
+            <p class="text-lg text-mut mt-5 max-w-[34em]">
+              AgentCraft is a working library of AI agents, configurations and automation
+              scripts — tutorials, market analysis and practical resources for people
+              building agents that ship.
             </p>
+            <div class="flex flex-wrap gap-3 mt-7">
+              <a href={`${base}blog`} class="btn btn-primary">
+                Read the blog
+              </a>
+              <a href="https://github.com/CamelCod/agentcraft" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                View on GitHub
+              </a>
+            </div>
+            <dl class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-9 border-t border-line pt-4">
+              <div>
+                <dt class="text-[13px] text-mut">Repository</dt>
+                <dd class="font-semibold text-[15px] mt-0.5">
+                  <a href="https://github.com/CamelCod/agentcraft" target="_blank" rel="noopener noreferrer" class="hover:text-primary-600">github.com/CamelCod</a>
+                </dd>
+              </div>
+              <div>
+                <dt class="text-[13px] text-mut">Content</dt>
+                <dd class="font-semibold text-[15px] mt-0.5">Blog · Analysis · Resources</dd>
+              </div>
+              <div>
+                <dt class="text-[13px] text-mut">Sync</dt>
+                <dd class="font-mono font-semibold text-[15px] mt-0.5">Every 6 hours</dd>
+              </div>
+            </dl>
           </div>
-          
-          <div class="bg-white rounded-lg p-6 shadow-md">
-            <div class="text-4xl mb-4">📊</div>
-            <h3 class="text-xl font-bold mb-2">Market Analysis</h3>
-            <p class="text-gray-600">
-              Expert insights on AI trends, tools, and industry best practices.
-            </p>
-          </div>
-          
-          <div class="bg-white rounded-lg p-6 shadow-md">
-            <div class="text-4xl mb-4">🔧</div>
-            <h3 class="text-xl font-bold mb-2">Practical Resources</h3>
-            <p class="text-gray-600">
-              Templates, checklists, and tools to accelerate your agent development.
-            </p>
-          </div>
+
+          <!-- Sheet-style visual: agent registry card -->
+          <svg class="w-full h-auto block text-ink" viewBox="0 0 720 500" role="img" aria-label="Line drawing of an agent registry sheet with a title block">
+            <g fill="none" stroke="currentColor">
+              <rect x="6" y="6" width="708" height="488" stroke-width="2"/>
+              <rect x="26" y="26" width="668" height="448" stroke-width="1"/>
+            </g>
+            <g stroke="#DFE3EA" stroke-width="1" fill="none">
+              <path d="M150 46V360M300 46V360M450 46V360M600 46V360M46 140H674M46 260H674" stroke-dasharray="2 6"/>
+            </g>
+            <g font-size="15" text-anchor="middle" fill="none" stroke="currentColor">
+              <circle cx="150" cy="42" r="13"/><circle cx="300" cy="42" r="13"/><circle cx="450" cy="42" r="13"/><circle cx="600" cy="42" r="13"/>
+              <circle cx="42" cy="140" r="13"/><circle cx="42" cy="260" r="13"/>
+            </g>
+            <g font-size="15" text-anchor="middle" class="fill-current">
+              <text x="150" y="47">A</text><text x="300" y="47">B</text><text x="450" y="47">C</text><text x="600" y="47">D</text>
+              <text x="42" y="145">1</text><text x="42" y="265">2</text>
+            </g>
+            <!-- agent nodes -->
+            <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+              <rect x="80" y="120" width="140" height="80" rx="8"/>
+              <rect x="280" y="120" width="140" height="80" rx="8"/>
+              <rect x="480" y="120" width="140" height="80" rx="8"/>
+              <rect x="180" y="280" width="140" height="80" rx="8"/>
+              <rect x="400" y="280" width="140" height="80" rx="8"/>
+            </g>
+            <g font-size="14" text-anchor="middle">
+              <text x="150" y="152">planner</text>
+              <text x="350" y="152">executor</text>
+              <text x="550" y="152">reviewer</text>
+              <text x="250" y="312">memory</text>
+              <text x="470" y="312">tools</text>
+            </g>
+            <!-- connections -->
+            <g fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M220 160H280M420 160H480M150 200V240H250V280M350 200V280H400"/>
+              <path d="M350 320H400"/>
+            </g>
+            <!-- amber marker -->
+            <g transform="translate(610 250)">
+              <path d="M0 -18L16 10H-16Z" fill="#D97706"/>
+              <text x="0" y="6" font-size="12" text-anchor="middle" fill="#0A192F">B</text>
+            </g>
+            <!-- title block -->
+            <g stroke="currentColor" fill="none" stroke-width="1">
+              <rect x="380" y="384" width="314" height="90"/>
+              <path d="M380 414H694M380 444H694M560 414V474"/>
+            </g>
+            <text x="394" y="405" font-size="16" class="font-display font-semibold">Agent registry — rev B</text>
+            <text x="394" y="434" font-size="12" class="fill-[#4B5568]">Source</text>
+            <text x="440" y="434" font-size="13">github.com/CamelCod</text>
+            <text x="394" y="464" font-size="12" class="fill-[#4B5568]">Status</text>
+            <text x="460" y="464" font-size="13">Open source</text>
+            <text x="574" y="434" font-size="12" class="fill-[#4B5568]">Rev</text>
+            <text x="610" y="434" font-size="13">B</text>
+            <text x="574" y="464" font-size="12" class="fill-[#4B5568]">Sync</text>
+            <text x="620" y="464" font-size="13">6h</text>
+            <text x="46" y="462" font-size="12" class="fill-[#4B5568]">Illustrative diagram</text>
+          </svg>
         </div>
       </div>
     </section>
-    
+
     <!-- Featured Blog Posts -->
     {featuredPosts.length > 0 && (
-      <section class="py-16 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="flex justify-between items-end mb-8">
-            <div>
-              <h2 class="text-3xl font-bold mb-2">Latest from the Blog</h2>
-              <p class="text-gray-600">Insights, tutorials, and best practices</p>
-            </div>
-            <a href={`${base}blog`} class="text-primary-600 hover:text-primary-700 font-medium">
+      <section class="py-16 md:py-24 bg-sunk border-t border-line">
+        <div class="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-14 items-end mb-10">
+            <h2 class="text-[clamp(28px,3.4vw,40px)]">Latest from the blog</h2>
+            <p class="text-mut text-[17px] max-w-[36em] lg:justify-self-end">
+              Tutorials, build notes and best practices for agent development.
+            </p>
+          </div>
+          <div class="flex justify-end mb-8 -mt-8">
+            <a href={`${base}blog`} class="text-primary-600 hover:text-primary-700 font-medium text-[15px]">
               View all posts →
             </a>
           </div>
-          
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
             {featuredPosts.map(post => (
               <BlogCard post={post} />
             ))}
@@ -98,48 +150,50 @@ const base = import.meta.env.BASE_URL;
         </div>
       </section>
     )}
-    
+
     <!-- Featured Analysis -->
     {featuredAnalysis && (
-      <section class="py-16 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="flex justify-between items-end mb-8">
-            <div>
-              <h2 class="text-3xl font-bold mb-2">Featured Analysis</h2>
-              <p class="text-gray-600">In-depth research and market insights</p>
-            </div>
-            <a href={`${base}analysis`} class="text-primary-600 hover:text-primary-700 font-medium">
+      <section class="py-16 md:py-24 bg-white border-t border-line">
+        <div class="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-14 items-end mb-10">
+            <h2 class="text-[clamp(28px,3.4vw,40px)]">Featured analysis</h2>
+            <p class="text-mut text-[17px] max-w-[36em] lg:justify-self-end">
+              In-depth research and market insights on agents and automation.
+            </p>
+          </div>
+          <div class="flex justify-end mb-8 -mt-8">
+            <a href={`${base}analysis`} class="text-primary-600 hover:text-primary-700 font-medium text-[15px]">
               View all analysis →
             </a>
           </div>
-          
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div class="md:col-span-1">
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div>
               <AnalysisCard post={featuredAnalysis} />
             </div>
-            <div class="md:col-span-1 lg:col-span-2 bg-white rounded-lg p-8 shadow-md">
-              <h3 class="text-2xl font-bold mb-4">Why AgentCraft?</h3>
-              <div class="space-y-4 text-gray-600">
+            <div class="lg:col-span-2 border border-line rounded-lg p-6 md:p-8 bg-white">
+              <h3 class="text-2xl font-semibold mb-4">Why AgentCraft?</h3>
+              <div class="space-y-4 text-mut">
                 <p>
-                  In the rapidly evolving world of AI and automation, having the right 
-                  knowledge and tools is crucial. AgentCraft bridges the gap between theory 
+                  In the rapidly evolving world of AI and automation, having the right
+                  knowledge and tools is crucial. AgentCraft bridges the gap between theory
                   and practice.
                 </p>
                 <ul class="space-y-2">
                   <li class="flex items-start gap-2">
-                    <span class="text-primary-600 font-bold">✓</span>
+                    <span class="text-accent font-bold">✓</span>
                     <span>Practical, production-ready examples</span>
                   </li>
                   <li class="flex items-start gap-2">
-                    <span class="text-primary-600 font-bold">✓</span>
+                    <span class="text-accent font-bold">✓</span>
                     <span>Cutting-edge industry insights</span>
                   </li>
                   <li class="flex items-start gap-2">
-                    <span class="text-primary-600 font-bold">✓</span>
+                    <span class="text-accent font-bold">✓</span>
                     <span>Community-driven development</span>
                   </li>
                   <li class="flex items-start gap-2">
-                    <span class="text-primary-600 font-bold">✓</span>
+                    <span class="text-accent font-bold">✓</span>
                     <span>Open-source and accessible</span>
                   </li>
                 </ul>
@@ -149,46 +203,46 @@ const base = import.meta.env.BASE_URL;
         </div>
       </section>
     )}
-    
+
     <!-- Newsletter CTA -->
-    <section class="py-16 bg-white">
-      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section class="py-16 md:py-24 bg-sunk border-t border-line">
+      <div class="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8">
         <NewsletterSignup />
       </div>
     </section>
-    
+
     <!-- Links Section -->
-    <section class="py-16 bg-gray-50">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 class="text-3xl font-bold mb-8 text-center">Explore More</h2>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <a href="https://github.com/CamelCod/agentcraft" target="_blank" rel="noopener noreferrer" class="card hover:scale-105 transition-transform">
-            <div class="p-6 text-center">
-              <div class="text-4xl mb-4">💻</div>
-              <h3 class="text-xl font-bold mb-2">Browse Agents</h3>
-              <p class="text-gray-600">Explore our collection of agent implementations</p>
+    <section class="py-16 md:py-24 bg-white border-t border-line">
+      <div class="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-[clamp(28px,3.4vw,40px)] mb-10">Explore more</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <a href="https://github.com/CamelCod/agentcraft" target="_blank" rel="noopener noreferrer" class="card hover:border-primary-400 transition-colors">
+            <div class="p-6">
+              <div class="font-mono text-[13px] text-mut mb-3">01</div>
+              <h3 class="text-xl font-semibold mb-2">Browse agents</h3>
+              <p class="text-mut">Explore our collection of agent implementations</p>
             </div>
           </a>
-          
-          <a href="https://github.com/CamelCod/agentcraft#readme" target="_blank" rel="noopener noreferrer" class="card hover:scale-105 transition-transform">
-            <div class="p-6 text-center">
-              <div class="text-4xl mb-4">📖</div>
-              <h3 class="text-xl font-bold mb-2">Documentation</h3>
-              <p class="text-gray-600">Learn how to get started with AgentCraft</p>
+
+          <a href="https://github.com/CamelCod/agentcraft#readme" target="_blank" rel="noopener noreferrer" class="card hover:border-primary-400 transition-colors">
+            <div class="p-6">
+              <div class="font-mono text-[13px] text-mut mb-3">02</div>
+              <h3 class="text-xl font-semibold mb-2">Documentation</h3>
+              <p class="text-mut">Learn how to get started with AgentCraft</p>
             </div>
           </a>
-          
-          <a href={`${base}resources`} class="card hover:scale-105 transition-transform">
-            <div class="p-6 text-center">
-              <div class="text-4xl mb-4">🎁</div>
-              <h3 class="text-xl font-bold mb-2">Free Resources</h3>
-              <p class="text-gray-600">Download templates, guides, and checklists</p>
+
+          <a href={`${base}resources`} class="card hover:border-primary-400 transition-colors">
+            <div class="p-6">
+              <div class="font-mono text-[13px] text-mut mb-3">03</div>
+              <h3 class="text-xl font-semibold mb-2">Free resources</h3>
+              <p class="text-mut">Download templates, guides, and checklists</p>
             </div>
           </a>
         </div>
       </div>
     </section>
   </main>
-  
+
   <Footer />
 </BaseLayout>
