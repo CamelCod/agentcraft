@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="robots" content="{{robots}}">
+<link rel="canonical" href="{{canonical}}">
+<meta property="og:type" content="{{ogType}}">
+<meta property="og:site_name" content="Agent Craft">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="{{baseUrl}}/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{title}}">
+<meta name="twitter:description" content="{{description}}">
+<meta name="twitter:image" content="{{baseUrl}}/assets/og-image.png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+{{jsonld}}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="0 0 410 354"><path d="M410 16H165A146 161 0 0 0 165 338H340" fill="none" stroke="currentColor" stroke-width="32"/><rect x="378" y="0" width="32" height="72" fill="currentColor"/><path fill="currentColor" fill-rule="evenodd" d="M112 291L197 70H247L330 291H290L271 235H170L152 291ZM184 204H258L222 105Z"/><rect x="363" y="306" width="47" height="48" fill="#D97706"/></symbol></svg>
+{{stagingBar}}
+<header><div class="wrap nav">
+  <a class="brand" href="/" aria-label="Agent Craft home"><svg role="img" aria-hidden="true"><use href="#mark"/></svg><span><b>Agent Craft</b><small>Project Management • MEP Production Support</small></span></a>
+  <nav aria-label="Main"><a href="/services/mep-for-buildings/">MEP for buildings</a><a href="/#process">How we work</a><a href="/about/">About</a><a href="/faq/">FAQ</a><a href="/blog/">Insights</a></nav>
+  <a class="btn p" href="/#contact">Send a scope</a>
+</div></header>
+
+<main id="main">
+{{body}}
+</main>
+
+<footer><div class="wrap foot">
+  <div>
+    <a class="brand" href="/" style="margin-bottom:14px"><svg aria-hidden="true"><use href="#mark"/></svg><span><b style="color:var(--ink)">Agent Craft</b><small>Project Management • MEP Production Support</small></span></a>
+    <p>{{legalName}} · Abu Dhabi Economic Licence {{licence}} (Freelance) · ADRA</p>
+    <p class="ar" lang="ar">ايجنت كرافت لخدمات ادارة المشاريع</p>
+    <p style="margin-top:10px"><a href="tel:{{phoneHref}}">{{phoneDisplay}}</a> · <a href="mailto:{{email}}">{{email}}</a></p>
+    <p style="margin-top:10px">© <span id="yr">2026</span> Agent Craft</p>
+  </div>
+  <nav aria-label="Footer"><a href="/services/mep-for-buildings/">MEP for buildings</a><a href="/about/">About</a><a href="/faq/">FAQ</a><a href="/blog/">Insights</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/#contact">Contact</a></nav>
+</div></footer>
+<script>window.SITE={{siteJson}};</script>
+<script src="/assets/main.js" defer></script>
+</body>
+</html>

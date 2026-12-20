@@ -1,0 +1,30 @@
+<section class="band rule" id="contact"><div class="wrap contact">
+  <div>
+    <h2>Send us a scope</h2>
+    <p style="color:var(--mut);font-size:17px;margin-top:16px">Tell us the building, the systems and your deadline. We reply with questions or a draft scope memo and a project-specific quotation.</p>
+    <p class="big"><a href="tel:{{phoneHref}}">{{phoneDisplay}}</a></p><p style="color:var(--mut);font-size:14px;margin-top:4px">Phone</p>
+    <dl>
+      <dt>Email</dt><dd><a href="mailto:{{email}}">{{email}}</a></dd>
+      <dt data-wa hidden>WhatsApp</dt><dd data-wa hidden class="mono"><a data-wa-link href="#"></a></dd>
+      <dt>Office</dt><dd>{{city}}</dd>
+    </dl>
+    <p class="note">Please do not attach drawings here. We agree a file exchange route and sign a mutual NDA first.</p>
+  </div>
+  <form id="enquiry" class="panel" novalidate>
+    <label>Your name<input name="name" autocomplete="name" required maxlength="120"></label>
+    <label>Company<input name="company" autocomplete="organization" required maxlength="160"></label>
+    <label>Work email<input name="email" type="email" autocomplete="email" required maxlength="160"></label>
+    <label>Phone<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+    <label>Your role<input name="role" autocomplete="organization-title" maxlength="120" placeholder="For example: MEP lead"></label>
+    <label>Project type<select name="projectType"><option>MEP for a building</option><option>Project management support</option><option>Industrial</option><option>Utilities</option><option>Water treatment</option><option>Infrastructure</option><option>Other</option></select></label>
+    <label>Emirate<select name="emirate"><option value="">Select</option><option>Abu Dhabi</option><option>Dubai</option><option>Sharjah</option><option>Ajman</option><option>Umm Al Quwain</option><option>Ras Al Khaimah</option><option>Fujairah</option></select></label>
+    <label>Approx. area (sq ft, optional)<input name="area" inputmode="numeric" maxlength="20"></label>
+    <label>Needed by<input name="neededBy" type="date"></label>
+    <label>Design stage<select name="stage"><option value="">Select</option><option>Concept</option><option>Schematic</option><option>Detailed design</option><option>Authority submission</option><option>Tender</option><option>Construction / shop drawings</option></select></label>
+    <label class="w">What do you need?<textarea name="message" required maxlength="4000" placeholder="For example: MEP production drawings for a G+20 residential building, detailed design stage, our CAD template, HVAC, drainage and fire fighting."></textarea></label>
+    <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+    <label class="chk w"><input type="checkbox" name="marketingConsent" value="yes"> I am happy to receive occasional updates from Agent Craft. Optional.</label>
+    <div class="fnote"><button class="btn p" type="submit">Send enquiry</button><span>We use your details only to reply. See our <a href="/privacy/">privacy notice</a>.</span></div>
+    <p id="out" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
