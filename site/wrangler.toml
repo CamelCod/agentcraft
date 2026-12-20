@@ -1,0 +1,10 @@
+# Cloudflare Pages project for the rebuilt site (staging). Not connected yet.
+# Deploying needs Cloudflare access from the owner. No routes or custom domains are set here.
+name = "agentcraft-site"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+# Enquiry storage: create a KV namespace in Cloudflare, then uncomment and fill in its id.
+# [[kv_namespaces]]
+# binding = "ENQUIRIES"
+# id = "TO-BE-CREATED"

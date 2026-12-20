@@ -1,0 +1,12 @@
+{
+  "siteName": "Agent Craft",
+  "legalName": "Agent Craft for Project Management Services",
+  "baseUrl": "https://agentcraftconsultancy.com",
+  "phoneDisplay": "+971 55 828 6328",
+  "phoneHref": "+971558286328",
+  "email": "help@agentcraftconsultancy.com",
+  "whatsappNumber": "",
+  "enquiryEndpoint": "/api/enquiry",
+  "licence": "CN-6906799",
+  "city": "Abu Dhabi, United Arab Emirates"
+}
